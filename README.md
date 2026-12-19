@@ -1,5 +1,7 @@
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/afa9c913-67f3-4c67-aa97-f180510d8c40" />
+
 ---
+
 # Node Override
 
 A data-driven prefab override system for **Godot 4**. Modify internal properties, swap node references, override animations, and attach child nodes to instantiated scenes—without turning on **Editable Children** or bloating your `.tscn` files.
