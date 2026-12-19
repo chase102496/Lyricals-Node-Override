@@ -21,7 +21,7 @@ Change any property on any node inside an instanced scene, and see every change 
 Tweak an animation inside an instanced scene for one instance only. Node Override copies the animation at runtime, so the shared original is never touched.
 
 ### 3. Fully Non-Destructive
-Node Override never edits the thing you're customizing permanently.
+Node Override never edits the thing you're customizing.
 
 * **The base scene stays untouched.** Every change lives in a `NodeOverrideResource`, so the original `.tscn` is never modified.
 * **Animations are copied, not edited.** An animation override is duplicated at runtime, and the shared `AnimationLibrary` is left alone.
