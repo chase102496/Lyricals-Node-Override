@@ -34,7 +34,7 @@ Node Override never edits the thing you're customizing.
 ---
 
 ## <img width="28" height="28" alt="image(3)" src="https://github.com/user-attachments/assets/afa9c913-67f3-4c67-aa97-f180510d8c40" /> Installation
-1. Copy `addons/node_override/` into your project.
+1. Copy and place contents into `addons/node_override/`
 2. Enable **Node Override** in **Project → Project Settings → Plugins**.
 
 ---
@@ -42,7 +42,7 @@ Node Override never edits the thing you're customizing.
 ## <img width="28" height="28" alt="image(3)" src="https://github.com/user-attachments/assets/afa9c913-67f3-4c67-aa97-f180510d8c40" /> Quick Start
 
 1. Add a **`NodeOverride`** as a child of an instanced scene, and assign a new **`NodeOverrideResource`** to **Data**.
-2. **Properties:** open the Animation panel, choose `edited_properties`, and add property tracks at time `0.0` on any node in the instance.
+2. **Properties:** check `edit children` on a node, open the Animation panel, choose `edited_properties`, and add property tracks at time `0.0`. Uncheck `edit children` when you are done.
 3. **Animations:** click **Add animation override**, pick an `AnimationPlayer` and an animation, and edit the copy.
 4. **Insert children:** add a `Node3D` as a direct child of `NodeOverride`. In the resource's **Inserts**, set **Child Path** to it and **Target Path** to its destination. Move it in the viewport, and the offset is saved with the scene.
 5. **Node references:** in the resource's **Node References**, point an internal node's `@export` property at a new node.
