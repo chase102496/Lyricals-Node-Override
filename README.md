@@ -20,8 +20,15 @@ Change any property on any node inside an instanced scene, and see every change 
 ### 2. Per-Instance Animation Overrides
 Tweak an animation inside an instanced scene for one instance only. Node Override copies the animation at runtime, so the shared original is never touched.
 
-### 3. Non-Destructive Child Insertion
-Attach new `Node3D` children, like weapons, hats, or VFX anchors, to nodes deep inside an instanced scene. They stay under `NodeOverride` in the editor with a live transform preview, and are moved into place at runtime.
+### 3. Fully Non-Destructive
+Node Override never edits the thing you're customizing permanently.
+
+* **The base scene stays untouched.** Every change lives in a `NodeOverrideResource`, so the original `.tscn` is never modified.
+* **Animations are copied, not edited.** An animation override is duplicated at runtime, and the shared `AnimationLibrary` is left alone.
+* **Inserted nodes stay put in the editor.** Attached `Node3D` children (weapons, hats, VFX anchors) remain under `NodeOverride` with a live transform preview, and are moved into place only when the game runs.
+* **Overrides are portable data.** Save them as a `.tres`, reuse them on other instances, or leave them on one. Nothing is baked into the scene you're overriding.
+
+---
 
 ---
 
