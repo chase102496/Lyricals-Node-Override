@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="16"
+   height="16"
+   fill="none"
+   viewBox="0 0 16 16"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="icon_node_override_insert_resource.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient12"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#edff00;stop-opacity:1;"
+         offset="0"
+         id="stop12" />
+      <stop
+         style="stop-color:#6cf500;stop-opacity:1;"
+         offset="1"
+         id="stop13" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient1"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#e1ff10;stop-opacity:1;"
+         offset="0"
+         id="stop1" />
+      <stop
+         style="stop-color:#45f700;stop-opacity:1;"
+         offset="1"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1"
+       id="linearGradient2"
+       x1="1.2757544"
+       y1="7.8197296"
+       x2="15.085786"
+       y2="7.8197296"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1"
+       id="linearGradient3"
+       gradientUnits="userSpaceOnUse"
+       x1="1.2757544"
+       y1="7.8197296"
+       x2="15.085786"
+       y2="7.8197296" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient12"
+       id="linearGradient13"
+       x1="8.0032807"
+       y1="11.432488"
+       x2="13.337363"
+       y2="11.432488"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.400946,0,0,1.400946,-4.9113835,-5.2964844)" />
+  </defs>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="3.1571213"
+     inkscape:cx="-82.195131"
+     inkscape:cy="-78.394201"
+     inkscape:window-width="3440"
+     inkscape:window-height="1361"
+     inkscape:window-x="-9"
+     inkscape:window-y="41"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <g
+     fill="#e0e0e0"
+     id="g1"
+     transform="matrix(0.8382766,0,0,0.83611675,0.61631854,-0.08011676)"
+     style="fill:url(#linearGradient2)">
+    <path
+       d="m 12.146,7.854 -5.932,5.932 c -0.14,0.14 -0.318,0.235 -0.511,0.274 L 2.471,14.706 A 1,1 0 0 1 1.295,13.53 L 1.941,10.297 A 1,1 0 0 1 2.214,9.787 L 8.146,3.854 Z M 10.793,1.207 a 1,1 0 0 1 1.414,0 l 2.586,2.586 a 1,1 0 0 1 0,1.414 l -1.94,1.94 -4,-4 z"
+       id="path1"
+       style="fill:url(#linearGradient3)" />
+  </g>
+  <path
+     style="fill:none;stroke:url(#linearGradient13);stroke-width:1.75959;stroke-linecap:round;stroke-linejoin:round;paint-order:markers fill stroke"
+     d="M 12.893748,8.3485684 V 13.091058 H 7.1805745"
+     id="path3" />
+  <path
+     style="fill:#6bfb23;fill-opacity:1;stroke:#5aff02;stroke-width:1.62493;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
+     d="M 9.6698423,14.735181 6.9350638,13.156256 9.5730366,10.518284 Z"
+     id="path4" />
+</svg>
