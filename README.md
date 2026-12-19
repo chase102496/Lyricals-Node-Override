@@ -4,7 +4,7 @@
 
 # Node Override
 
-A data-driven prefab override system for **Godot 4**. Modify internal properties, swap node references, override animations, and attach child nodes to instantiated scenes—without turning on **Editable Children** or bloating your `.tscn` files.
+A data-driven prefab override system for **Godot 4**. Modify internal properties, swap node references, override animations, and attach child nodes to instantiated scenes without turning on **Editable Children** or bloating your `.tscn` files.
 
 ---
 
@@ -82,13 +82,6 @@ If you rename or reorganize nodes inside your base `.tscn` file:
 1. `NodeOverride` will display a configuration warning in the Scene Tree.
 2. Select the `NodeOverride` node and click **Fix broken tracks** in the Inspector.
 3. Click **Fix all suggested** to automatically remap renamed nodes using similarity matching, or pick the new target nodes manually from the dropdowns.
-
----
-
-## Requirements
-
-* **Godot 4.3+** (uses typed GDScript, `EditorUndoRedoManager`, and `is not` syntax).
-* *(Optional)* If using `ApplyTiming.SCENE_READY`, ensure an autoload named `SceneManager` exposing a `scene_load_end` signal exists in your project.
 
 ---
 
