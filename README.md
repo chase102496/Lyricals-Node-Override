@@ -34,7 +34,7 @@ Node Override never edits the thing you're customizing.
 ---
 
 ## <img width="28" height="28" alt="image(3)" src="https://github.com/user-attachments/assets/afa9c913-67f3-4c67-aa97-f180510d8c40" /> Installation
-1. Copy `addons/node_override/` into your project.
+1. Copy and place contents into `addons/node_override/`
 2. Enable **Node Override** in **Project → Project Settings → Plugins**.
 
 ---
